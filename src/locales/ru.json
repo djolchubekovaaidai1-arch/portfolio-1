@@ -1,0 +1,39 @@
+
+
+
+ {
+  "nav": {
+    "about": "Обо мне",
+    "skills": "Навыки",
+    "projects": "Проекты",
+    "contact": "Контакты"
+  },
+  
+  "hero": {
+    "title": "Frontend Developer",
+    "description": "Frontend Developer passionate about creating modern, responsive and user-friendly web applications.",
+    "projects": "Проекты",
+    "contact": "Связаться"
+  },
+  "about": {
+    "title": "Обо мне",
+    "description": "Я Frontend Developer, который любит создавать современные, адаптивные и удобные веб-приложения. Постоянно изучаю новые технологии и совершенствую свои навыки через реальные проекты.",
+    "card1": "Создаю современные пользовательские интерфейсы.",
+    "card2": "Работаю с React, JavaScript и TypeScript.",
+    "card3": "Свободно использую кыргызский, русский и английский языки."
+  },
+  "skills": {
+    "title": "Навыки",
+    "description": "Технологии и инструменты, которые я использую для разработки современных веб-приложений."
+  },
+   "projects": {
+    "title": "Проекты",
+    "description": "Некоторые проекты, которые я разработала с использованием современных frontend технологий."
+  },
+   "contact": {
+    "title": "Контакты",
+    "description": "Свяжитесь со мной через удобный для вас способ."
+  }
+
+
+}

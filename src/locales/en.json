@@ -1,0 +1,33 @@
+ {
+  "nav": {
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Frontend Developer",
+    "description": "Frontend Developer passionate about creating modern, responsive and user-friendly web applications.",
+    "projects": "Projects",
+    "contact": "Contact Me"
+  },
+   "about": {
+    "title": "About Me",
+    "description": "I am a Frontend Developer who enjoys building modern, responsive and user-friendly web applications. I continuously improve my skills through real-world projects.",
+    "card1": "Building modern user interfaces.",
+    "card2": "Working with React, JavaScript and TypeScript.",
+    "card3": "Using Kyrgyz, Russian and English languages."
+  },
+  "skills": {
+    "title": "Skills",
+    "description": "Technologies and tools I use to build modern web applications."
+  },
+  "projects": {
+    "title": "Projects",
+    "description": "A selection of projects built using modern frontend technologies."
+  },
+  "contact": {
+    "title": "Contact",
+    "description": "Feel free to reach out through any of the platforms below."
+  }
+}
